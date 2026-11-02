@@ -1,0 +1,17 @@
+wrote /home/claude/runs/v12/feat_seed0_D.npz (2000, 512) (200, 24, 512)
+wrote /home/claude/runs/v12/feat_seed1_D.npz (2000, 512) (200, 24, 512)
+wrote /home/claude/runs/v12/feat_seed2_D.npz (2000, 512) (200, 24, 512)
+wrote /home/claude/runs/v12/feat_seed0_B.npz (2000, 512) (0, 24, 512)
+wrote /home/claude/runs/v12/feat_seed1_B.npz (2000, 512) (0, 24, 512)
+wrote /home/claude/runs/v12/feat_seed2_B.npz (2000, 512) (0, 24, 512)
+wrote /home/claude/runs/v12/feat_seed0_C2.npz (3000, 512) (300, 24, 512)
+exists /home/claude/runs/v12/feat_seed0_D.npz
+exists /home/claude/runs/v12/feat_seed1_D.npz
+exists /home/claude/runs/v12/feat_seed2_D.npz
+exists /home/claude/runs/v12/feat_seed0_B.npz
+exists /home/claude/runs/v12/feat_seed1_B.npz
+exists /home/claude/runs/v12/feat_seed2_B.npz
+exists /home/claude/runs/v12/feat_seed0_C2.npz
+wrote /home/claude/runs/v12/feat_seed1_C2.npz (3000, 512) (300, 24, 512)
+wrote /home/claude/runs/v12/feat_seed2_C2.npz (3000, 512) (300, 24, 512)
+ALL_DONE

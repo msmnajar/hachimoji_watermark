@@ -1,0 +1,345 @@
+{
+ "brats|0|Hachimoji|T32|OP-A": {
+  "FA": 90,
+  "involved": 89,
+  "pct_involved": 10.6,
+  "max_per_patient": 6,
+  "top1pct_k": 9,
+  "top1pct_share": 36.7,
+  "reciprocal_pct": 51.1,
+  "unordered": 67
+ },
+ "brats|0|DNA4|T32|OP-A": {
+  "FA": 11,
+  "involved": 19,
+  "pct_involved": 2.3,
+  "max_per_patient": 2,
+  "top1pct_k": 9,
+  "top1pct_share": 72.7,
+  "reciprocal_pct": 18.2,
+  "unordered": 10
+ },
+ "brats|0|BCH|T32|OP-A": {
+  "FA": 65,
+  "involved": 71,
+  "pct_involved": 8.4,
+  "max_per_patient": 5,
+  "top1pct_k": 9,
+  "top1pct_share": 36.9,
+  "reciprocal_pct": 61.5,
+  "unordered": 45
+ },
+ "brats|0|Hachimoji|T32|OP-B": {
+  "FA": 25,
+  "involved": 30,
+  "pct_involved": 3.6,
+  "max_per_patient": 4,
+  "top1pct_k": 9,
+  "top1pct_share": 60.0,
+  "reciprocal_pct": 56.0,
+  "unordered": 18
+ },
+ "brats|1|Hachimoji|T32|OP-A": {
+  "FA": 80,
+  "involved": 91,
+  "pct_involved": 10.8,
+  "max_per_patient": 7,
+  "top1pct_k": 9,
+  "top1pct_share": 38.8,
+  "reciprocal_pct": 50.0,
+  "unordered": 60
+ },
+ "brats|1|DNA4|T32|OP-A": {
+  "FA": 46,
+  "involved": 62,
+  "pct_involved": 7.4,
+  "max_per_patient": 6,
+  "top1pct_k": 9,
+  "top1pct_share": 47.8,
+  "reciprocal_pct": 21.7,
+  "unordered": 41
+ },
+ "brats|1|BCH|T32|OP-A": {
+  "FA": 64,
+  "involved": 67,
+  "pct_involved": 8.0,
+  "max_per_patient": 7,
+  "top1pct_k": 9,
+  "top1pct_share": 43.8,
+  "reciprocal_pct": 68.8,
+  "unordered": 42
+ },
+ "brats|1|Hachimoji|T32|OP-B": {
+  "FA": 11,
+  "involved": 19,
+  "pct_involved": 2.3,
+  "max_per_patient": 3,
+  "top1pct_k": 9,
+  "top1pct_share": 81.8,
+  "reciprocal_pct": 18.2,
+  "unordered": 10
+ },
+ "brats|2|Hachimoji|T32|OP-A": {
+  "FA": 91,
+  "involved": 82,
+  "pct_involved": 9.7,
+  "max_per_patient": 15,
+  "top1pct_k": 9,
+  "top1pct_share": 46.2,
+  "reciprocal_pct": 46.2,
+  "unordered": 70
+ },
+ "brats|2|DNA4|T32|OP-A": {
+  "FA": 57,
+  "involved": 72,
+  "pct_involved": 8.6,
+  "max_per_patient": 6,
+  "top1pct_k": 9,
+  "top1pct_share": 45.6,
+  "reciprocal_pct": 17.5,
+  "unordered": 52
+ },
+ "brats|2|BCH|T32|OP-A": {
+  "FA": 97,
+  "involved": 75,
+  "pct_involved": 8.9,
+  "max_per_patient": 14,
+  "top1pct_k": 9,
+  "top1pct_share": 45.4,
+  "reciprocal_pct": 74.2,
+  "unordered": 61
+ },
+ "brats|2|Hachimoji|T32|OP-B": {
+  "FA": 44,
+  "involved": 45,
+  "pct_involved": 5.3,
+  "max_per_patient": 9,
+  "top1pct_k": 9,
+  "top1pct_share": 63.6,
+  "reciprocal_pct": 45.5,
+  "unordered": 34
+ },
+ "nih|0|Hachimoji|T32|OP-A": {
+  "FA": 135,
+  "involved": 109,
+  "pct_involved": 10.9,
+  "max_per_patient": 8,
+  "top1pct_k": 10,
+  "top1pct_share": 38.5,
+  "reciprocal_pct": 56.3,
+  "unordered": 97
+ },
+ "nih|0|DNA4|T32|OP-A": {
+  "FA": 91,
+  "involved": 112,
+  "pct_involved": 11.2,
+  "max_per_patient": 6,
+  "top1pct_k": 10,
+  "top1pct_share": 41.8,
+  "reciprocal_pct": 19.8,
+  "unordered": 82
+ },
+ "nih|0|BCH|T32|OP-A": {
+  "FA": 54,
+  "involved": 70,
+  "pct_involved": 7.0,
+  "max_per_patient": 5,
+  "top1pct_k": 10,
+  "top1pct_share": 44.4,
+  "reciprocal_pct": 25.9,
+  "unordered": 47
+ },
+ "nih|0|Hachimoji|T32|OP-B": {
+  "FA": 0
+ },
+ "nih|1|Hachimoji|T32|OP-A": {
+  "FA": 207,
+  "involved": 121,
+  "pct_involved": 12.1,
+  "max_per_patient": 25,
+  "top1pct_k": 10,
+  "top1pct_share": 48.3,
+  "reciprocal_pct": 54.1,
+  "unordered": 151
+ },
+ "nih|1|DNA4|T32|OP-A": {
+  "FA": 47,
+  "involved": 44,
+  "pct_involved": 4.4,
+  "max_per_patient": 10,
+  "top1pct_k": 10,
+  "top1pct_share": 74.5,
+  "reciprocal_pct": 29.8,
+  "unordered": 40
+ },
+ "nih|1|Hachimoji|T32|OP-B": {
+  "FA": 115,
+  "involved": 85,
+  "pct_involved": 8.5,
+  "max_per_patient": 16,
+  "top1pct_k": 10,
+  "top1pct_share": 52.2,
+  "reciprocal_pct": 62.6,
+  "unordered": 79
+ },
+ "nih|2|Hachimoji|T32|OP-A": {
+  "FA": 184,
+  "involved": 142,
+  "pct_involved": 14.2,
+  "max_per_patient": 14,
+  "top1pct_k": 10,
+  "top1pct_share": 37.0,
+  "reciprocal_pct": 58.7,
+  "unordered": 130
+ },
+ "nih|2|DNA4|T32|OP-A": {
+  "FA": 20,
+  "involved": 32,
+  "pct_involved": 3.2,
+  "max_per_patient": 3,
+  "top1pct_k": 10,
+  "top1pct_share": 65.0,
+  "reciprocal_pct": 20.0,
+  "unordered": 18
+ },
+ "nih|2|BCH|T32|OP-A": {
+  "FA": 138,
+  "involved": 125,
+  "pct_involved": 12.5,
+  "max_per_patient": 7,
+  "top1pct_k": 10,
+  "top1pct_share": 39.9,
+  "reciprocal_pct": 29.0,
+  "unordered": 118
+ },
+ "nih|2|Hachimoji|T32|OP-B": {
+  "FA": 32,
+  "involved": 47,
+  "pct_involved": 4.7,
+  "max_per_patient": 4,
+  "top1pct_k": 10,
+  "top1pct_share": 50.0,
+  "reciprocal_pct": 12.5,
+  "unordered": 30
+ },
+ "isic|0|Hachimoji|T32|OP-A": {
+  "FA": 51,
+  "involved": 68,
+  "pct_involved": 4.4,
+  "max_per_patient": 5,
+  "top1pct_k": 16,
+  "top1pct_share": 62.7,
+  "reciprocal_pct": 39.2,
+  "unordered": 41
+ },
+ "isic|0|DNA4|T32|OP-A": {
+  "FA": 19,
+  "involved": 37,
+  "pct_involved": 2.4,
+  "max_per_patient": 2,
+  "top1pct_k": 16,
+  "top1pct_share": 73.7,
+  "reciprocal_pct": 0.0,
+  "unordered": 19
+ },
+ "isic|0|BCH|T32|OP-A": {
+  "FA": 58,
+  "involved": 78,
+  "pct_involved": 5.0,
+  "max_per_patient": 5,
+  "top1pct_k": 16,
+  "top1pct_share": 51.7,
+  "reciprocal_pct": 34.5,
+  "unordered": 48
+ },
+ "isic|0|Hachimoji|T32|OP-B": {
+  "FA": 17,
+  "involved": 32,
+  "pct_involved": 2.1,
+  "max_per_patient": 3,
+  "top1pct_k": 16,
+  "top1pct_share": 82.4,
+  "reciprocal_pct": 0.0,
+  "unordered": 17
+ },
+ "isic|1|Hachimoji|T32|OP-A": {
+  "FA": 123,
+  "involved": 138,
+  "pct_involved": 8.9,
+  "max_per_patient": 7,
+  "top1pct_k": 16,
+  "top1pct_share": 44.7,
+  "reciprocal_pct": 26.0,
+  "unordered": 107
+ },
+ "isic|1|DNA4|T32|OP-A": {
+  "FA": 77,
+  "involved": 91,
+  "pct_involved": 5.8,
+  "max_per_patient": 7,
+  "top1pct_k": 16,
+  "top1pct_share": 53.2,
+  "reciprocal_pct": 26.0,
+  "unordered": 67
+ },
+ "isic|1|BCH|T32|OP-A": {
+  "FA": 132,
+  "involved": 140,
+  "pct_involved": 9.0,
+  "max_per_patient": 6,
+  "top1pct_k": 16,
+  "top1pct_share": 40.2,
+  "reciprocal_pct": 36.4,
+  "unordered": 108
+ },
+ "isic|1|Hachimoji|T32|OP-B": {
+  "FA": 23,
+  "involved": 35,
+  "pct_involved": 2.2,
+  "max_per_patient": 3,
+  "top1pct_k": 16,
+  "top1pct_share": 73.9,
+  "reciprocal_pct": 34.8,
+  "unordered": 19
+ },
+ "isic|2|Hachimoji|T32|OP-A": {
+  "FA": 153,
+  "involved": 162,
+  "pct_involved": 10.4,
+  "max_per_patient": 8,
+  "top1pct_k": 16,
+  "top1pct_share": 40.5,
+  "reciprocal_pct": 49.7,
+  "unordered": 115
+ },
+ "isic|2|DNA4|T32|OP-A": {
+  "FA": 159,
+  "involved": 173,
+  "pct_involved": 11.1,
+  "max_per_patient": 7,
+  "top1pct_k": 16,
+  "top1pct_share": 33.3,
+  "reciprocal_pct": 36.5,
+  "unordered": 130
+ },
+ "isic|2|BCH|T32|OP-A": {
+  "FA": 137,
+  "involved": 149,
+  "pct_involved": 9.6,
+  "max_per_patient": 9,
+  "top1pct_k": 16,
+  "top1pct_share": 40.9,
+  "reciprocal_pct": 29.2,
+  "unordered": 117
+ },
+ "isic|2|Hachimoji|T32|OP-B": {
+  "FA": 53,
+  "involved": 77,
+  "pct_involved": 4.9,
+  "max_per_patient": 4,
+  "top1pct_k": 16,
+  "top1pct_share": 54.7,
+  "reciprocal_pct": 11.3,
+  "unordered": 50
+ }
+}

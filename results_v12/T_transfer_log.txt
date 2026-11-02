@@ -1,0 +1,1 @@
+{"utc": "2026-11-01T10:59:10.947044+00:00", "event": "T_NIH images prepared on laptop with prep_v12.py (sha256 ecd53ac9...), 42 archives transferred; all hashes equal laptop hashes; 20838 images decode-checked", "n": 20838}

@@ -1,0 +1,1 @@
+1 C2 1185 {'reject_fail': 8996862, 'accept_genuine': 127, 'reject_tag': 11} {'accept_genuine': 5253, 'reject_fail': 1943, 'reject_tag': 4} T1 mismatches 0

@@ -1,0 +1,1 @@
+{"k_pairs": 30000, "same_patient_pairs": 1} {'R2': {'FA': 0, 'upper95_finite_population': 9.985722952126421e-05, 'claim_FAR_le_1e4': True, 'genuine_accept': 0.6653333333333333}, 'R0': {'FA': 0, 'upper95_finite_population': 9.985722952126421e-05, 'claim_FAR_le_1e4': True, 'genuine_accept': 0.7274166666666667}}

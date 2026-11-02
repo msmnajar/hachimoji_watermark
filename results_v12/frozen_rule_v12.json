@@ -1,0 +1,31 @@
+{
+ "rule": "R2: all three models (seeds 0, 1, 2) accept; bounded-distance Hachimoji decoder, T = 32",
+ "cfg_index": 1185,
+ "cfg": {
+  "fam": "HRS8",
+  "q": 1.0,
+  "il": true,
+  "m": 3,
+  "nblk": 24,
+  "nc": 7,
+  "k": 4,
+  "s": 0,
+  "msg_bits": 288
+ },
+ "calibration": {
+  "cfg": 1185,
+  "content": 256,
+  "q": 1.0,
+  "il": true,
+  "FA_R2": 0,
+  "GAR_R2": 0.6568055555555555,
+  "FA_R0": 8,
+  "GAR_R0": 0.7213888888888889,
+  "FA_any_model": [
+   8,
+   127,
+   70
+  ]
+ },
+ "full_check_FA_R2": 0
+}

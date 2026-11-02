@@ -1,0 +1,77 @@
+{
+ "brats": {
+  "union_over_seeds": 176,
+  "in_all_3_seeds": 1,
+  "in_at_least_2_seeds": 20,
+  "within_seed_family_overlap": [
+   {
+    "seed": 0,
+    "hachimoji": 67,
+    "shared_with_BCH": 29,
+    "shared_with_DNA4": 8
+   },
+   {
+    "seed": 1,
+    "hachimoji": 60,
+    "shared_with_BCH": 29,
+    "shared_with_DNA4": 16
+   },
+   {
+    "seed": 2,
+    "hachimoji": 70,
+    "shared_with_BCH": 45,
+    "shared_with_DNA4": 32
+   }
+  ]
+ },
+ "nih": {
+  "union_over_seeds": 334,
+  "in_all_3_seeds": 5,
+  "in_at_least_2_seeds": 39,
+  "within_seed_family_overlap": [
+   {
+    "seed": 0,
+    "hachimoji": 97,
+    "shared_with_BCH": 10,
+    "shared_with_DNA4": 15
+   },
+   {
+    "seed": 1,
+    "hachimoji": 151,
+    "shared_with_BCH": null,
+    "shared_with_DNA4": 34
+   },
+   {
+    "seed": 2,
+    "hachimoji": 130,
+    "shared_with_BCH": 35,
+    "shared_with_DNA4": 14
+   }
+  ]
+ },
+ "isic": {
+  "union_over_seeds": 237,
+  "in_all_3_seeds": 2,
+  "in_at_least_2_seeds": 24,
+  "within_seed_family_overlap": [
+   {
+    "seed": 0,
+    "hachimoji": 41,
+    "shared_with_BCH": 14,
+    "shared_with_DNA4": 5
+   },
+   {
+    "seed": 1,
+    "hachimoji": 107,
+    "shared_with_BCH": 41,
+    "shared_with_DNA4": 27
+   },
+   {
+    "seed": 2,
+    "hachimoji": 115,
+    "shared_with_BCH": 41,
+    "shared_with_DNA4": 71
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "n_attempts": 17273,
+ "T1_mismatch": 0,
+ "T2_mismatch": 0,
+ "T3_mismatch": 0,
+ "T3_n": 300,
+ "helper_mismatch": 0,
+ "status": {
+  "reject_fail": 11898,
+  "accept_genuine": 5372,
+  "reject_tag": 3
+ },
+ "n_pipeline_pairs": 8997000,
+ "seed": 2,
+ "cfg_index": 1185,
+ "cfg": {
+  "fam": "HRS8",
+  "q": 1.0,
+  "il": true,
+  "m": 3,
+  "nblk": 24,
+  "nc": 7,
+  "k": 4,
+  "s": 0,
+  "msg_bits": 288
+ },
+ "T": 32
+}

@@ -1,0 +1,95 @@
+{
+ "pairs_per_half": 999000,
+ "results": {
+  "('R0', None, 1, (0,))": [
+   {
+    "select_half": 0,
+    "cfg": 1051,
+    "GAR_sel": 0.6899122807017544,
+    "FA_sel": 0,
+    "GAR_other": 0.6952380952380952,
+    "FA_other": 0
+   },
+   {
+    "select_half": 1,
+    "cfg": 1051,
+    "GAR_sel": 0.6952380952380952,
+    "FA_sel": 0,
+    "GAR_other": 0.6899122807017544,
+    "FA_other": 0
+   }
+  ],
+  "('R2', None, 3, (0, 1, 2))": [
+   {
+    "select_half": 0,
+    "cfg": 1159,
+    "GAR_sel": 0.7929824561403509,
+    "FA_sel": 0,
+    "GAR_other": 0.796031746031746,
+    "FA_other": 1
+   },
+   {
+    "select_half": 1,
+    "cfg": 1163,
+    "GAR_sel": 0.7853174603174603,
+    "FA_sel": 0,
+    "GAR_other": 0.781578947368421,
+    "FA_other": 0
+   }
+  ],
+  "('R3', 0, 3, (0, 1, 2))": [
+   {
+    "select_half": 0,
+    "cfg": 1146,
+    "GAR_sel": 0.8210526315789474,
+    "FA_sel": 0,
+    "GAR_other": 0.8265873015873015,
+    "FA_other": 6
+   },
+   {
+    "select_half": 1,
+    "cfg": 1156,
+    "GAR_sel": 0.8015873015873016,
+    "FA_sel": 0,
+    "GAR_other": 0.7991228070175439,
+    "FA_other": 0
+   }
+  ],
+  "('R3', 1, 3, (0, 1, 2))": [
+   {
+    "select_half": 0,
+    "cfg": 1146,
+    "GAR_sel": 0.8162280701754386,
+    "FA_sel": 0,
+    "GAR_other": 0.8142857142857143,
+    "FA_other": 3
+   },
+   {
+    "select_half": 1,
+    "cfg": 1153,
+    "GAR_sel": 0.8071428571428572,
+    "FA_sel": 0,
+    "GAR_other": 0.8052631578947368,
+    "FA_other": 0
+   }
+  ],
+  "('R2', None, 2, (0, 1, 2))": [
+   {
+    "select_half": 0,
+    "cfg": 1185,
+    "GAR_sel": 0.7442982456140351,
+    "FA_sel": 0,
+    "GAR_other": 0.7448412698412699,
+    "FA_other": 1
+   },
+   {
+    "select_half": 1,
+    "cfg": 1187,
+    "GAR_sel": 0.7638888888888888,
+    "FA_sel": 0,
+    "GAR_other": 0.7614035087719299,
+    "FA_other": 1
+   }
+  ]
+ }
+}
