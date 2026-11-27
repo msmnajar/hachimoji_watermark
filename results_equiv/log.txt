@@ -1,0 +1,14 @@
+exhaustive {'cases': 1597440, 'violations': 0}
+SIPI done 153
+BraTS done 496
+NIH done 872
+ISIC done 1236
+BrainTumorMRI_Nickparvar done 1595
+CT_Kidney done 1948
+BrainMRI_Navoneel done 2312
+TCGA_LGG_Buda done 2679
+MIAS done 3055
+BoneBreak done 3410
+RetinaFundus done 3793
+COVID_CXR_Cohen done 4159
+ALL DONE 4315

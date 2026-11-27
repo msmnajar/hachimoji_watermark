@@ -1,0 +1,97 @@
+{
+ "set": "nih100",
+ "config": {
+  "fam": "HRS64",
+  "q": 1.0,
+  "il": true,
+  "m": 6,
+  "nblk": 1,
+  "nc": 63,
+  "k": 20,
+  "s": 4,
+  "payload": 120,
+  "GAR": 0.8535,
+  "worst": 0.0,
+  "FA": {
+   "other_patient": 0,
+   "neighbour_1": 26,
+   "neighbour_2": 0
+  }
+ },
+ "payload_content_bits": 88,
+ "tag_bits": 32,
+ "GAR_24": 0.8970833333333333,
+ "GAR_34": 0.8685294117647059,
+ "per_condition": {
+  "Gaussian_5": 1.0,
+  "Gaussian_10": 1.0,
+  "Gaussian_20": 1.0,
+  "Gaussian_40": 1.0,
+  "SaltPepper_1%": 1.0,
+  "SaltPepper_5%": 1.0,
+  "SaltPepper_10%": 1.0,
+  "JPEG_90": 1.0,
+  "JPEG_70": 1.0,
+  "JPEG_50": 1.0,
+  "JPEG_30": 1.0,
+  "Median_3": 1.0,
+  "Median_5": 1.0,
+  "Rotation_5": 0.96,
+  "Rotation_10": 0.52,
+  "Rotation_30": 0.01,
+  "Scale_0.5": 1.0,
+  "Scale_0.75": 1.0,
+  "Crop_10%": 0.9,
+  "Crop_25%": 0.18,
+  "HistEq": 0.96,
+  "Unseen_Rotation_45": 0.0,
+  "Unseen_Gaussian_60": 1.0,
+  "Unseen_JPEG_10": 1.0,
+  "Unseen_Unsharp": 1.0,
+  "Unseen_Speckle_0.05": 1.0,
+  "Unseen_MotionBlur_7": 1.0,
+  "Cmp_Gaussian_var0.01": 1.0,
+  "Cmp_Gaussian_var0.1": 1.0,
+  "Cmp_Rotation_25": 0.0,
+  "Cmp_Median_7": 1.0,
+  "PACS_PNG": 1.0,
+  "PACS_JPEG95": 1.0,
+  "Downsample_x2": 1.0
+ },
+ "FA": 8,
+ "n_impostor": 9900,
+ "fa_pairs": [
+  [
+   "00000013_000.png",
+   "00000063_000.png"
+  ],
+  [
+   "00000018_000.png",
+   "00000021_000.png"
+  ],
+  [
+   "00000021_000.png",
+   "00000018_000.png"
+  ],
+  [
+   "00000027_000.png",
+   "00000061_000.png"
+  ],
+  [
+   "00000034_000.png",
+   "00000072_000.png"
+  ],
+  [
+   "00000061_000.png",
+   "00000043_000.png"
+  ],
+  [
+   "00000072_000.png",
+   "00000034_000.png"
+  ],
+  [
+   "00000091_000.png",
+   "00000037_000.png"
+  ]
+ ]
+}

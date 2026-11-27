@@ -1,0 +1,326 @@
+{
+ "note": "tau=1.00 selected on validation; other taus descriptive only",
+ "impostor_counts": {
+  "other_slice": 380,
+  "wrong_key": 312
+ },
+ "impostor_max": {
+  "other_slice": 0.9546,
+  "wrong_key": 0.521
+ },
+ "curve": [
+  {
+   "tau": 0.8,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 1.0,
+    "all34": 0.9853
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.9905,
+    "all34": 0.9676
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.9976,
+    "all34": 0.9941
+   },
+   "FAR_other_slice": 0.2526,
+   "FAR_wrong_key": 0.0
+  },
+  {
+   "tau": 0.85,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 0.9976,
+    "all34": 0.9765
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.9905,
+    "all34": 0.9618
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.9881,
+    "all34": 0.975
+   },
+   "FAR_other_slice": 0.0974,
+   "FAR_wrong_key": 0.0
+  },
+  {
+   "tau": 0.9,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 0.981,
+    "all34": 0.9618
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.9714,
+    "all34": 0.9426
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.981,
+    "all34": 0.9559
+   },
+   "FAR_other_slice": 0.0526,
+   "FAR_wrong_key": 0.0
+  },
+  {
+   "tau": 0.95,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 0.9619,
+    "all34": 0.9118
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.9381,
+    "all34": 0.9074
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.95,
+    "all34": 0.9162
+   },
+   "FAR_other_slice": 0.0079,
+   "FAR_wrong_key": 0.0
+  },
+  {
+   "tau": 0.98,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 0.9262,
+    "all34": 0.8618
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.8976,
+    "all34": 0.8779
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.9095,
+    "all34": 0.8838
+   },
+   "FAR_other_slice": 0.0,
+   "FAR_wrong_key": 0.0
+  },
+  {
+   "tau": 0.99,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 0.8762,
+    "all34": 0.8147
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.8643,
+    "all34": 0.8574
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.8667,
+    "all34": 0.8412
+   },
+   "FAR_other_slice": 0.0,
+   "FAR_wrong_key": 0.0
+  },
+  {
+   "tau": 1.0,
+   "E2_brats": {
+    "clinical": 1.0,
+    "standard": 0.8095,
+    "all34": 0.7603
+   },
+   "E5_nih": {
+    "clinical": 1.0,
+    "standard": 0.8333,
+    "all34": 0.8353
+   },
+   "E5_isic": {
+    "clinical": 1.0,
+    "standard": 0.8143,
+    "all34": 0.8059
+   },
+   "FAR_other_slice": 0.0,
+   "FAR_wrong_key": 0.0
+  }
+ ],
+ "per_attack_accept_tau1_brats": {
+  "Gaussian_5": 1.0,
+  "Gaussian_10": 1.0,
+  "Gaussian_20": 0.9,
+  "Gaussian_40": 0.55,
+  "SaltPepper_1%": 1.0,
+  "SaltPepper_5%": 0.7,
+  "SaltPepper_10%": 0.35,
+  "JPEG_90": 1.0,
+  "JPEG_70": 1.0,
+  "JPEG_50": 1.0,
+  "JPEG_30": 1.0,
+  "Median_3": 1.0,
+  "Median_5": 1.0,
+  "Rotation_5": 0.8,
+  "Rotation_10": 0.4,
+  "Rotation_30": 0.0,
+  "Scale_0.5": 1.0,
+  "Scale_0.75": 1.0,
+  "Crop_10%": 1.0,
+  "Crop_25%": 1.0,
+  "HistEq": 0.3,
+  "Unseen_Rotation_45": 0.0,
+  "Unseen_Gaussian_60": 0.05,
+  "Unseen_JPEG_10": 1.0,
+  "Unseen_Unsharp": 1.0,
+  "Unseen_Speckle_0.05": 0.9,
+  "Unseen_MotionBlur_7": 1.0,
+  "Cmp_Gaussian_var0.01": 0.9,
+  "Cmp_Gaussian_var0.1": 0.0,
+  "Cmp_Rotation_25": 0.05,
+  "Cmp_Median_7": 0.95,
+  "PACS_PNG": 1.0,
+  "PACS_JPEG95": 1.0,
+  "Downsample_x2": 1.0
+ },
+ "per_attack_accept_tau1_nih": {
+  "Gaussian_5": 1.0,
+  "Gaussian_10": 1.0,
+  "Gaussian_20": 1.0,
+  "Gaussian_40": 1.0,
+  "SaltPepper_1%": 1.0,
+  "SaltPepper_5%": 1.0,
+  "SaltPepper_10%": 1.0,
+  "JPEG_90": 1.0,
+  "JPEG_70": 1.0,
+  "JPEG_50": 1.0,
+  "JPEG_30": 1.0,
+  "Median_3": 1.0,
+  "Median_5": 1.0,
+  "Rotation_5": 0.6,
+  "Rotation_10": 0.2,
+  "Rotation_30": 0.0,
+  "Scale_0.5": 1.0,
+  "Scale_0.75": 1.0,
+  "Crop_10%": 0.65,
+  "Crop_25%": 0.05,
+  "HistEq": 1.0,
+  "Unseen_Rotation_45": 0.0,
+  "Unseen_Gaussian_60": 0.95,
+  "Unseen_JPEG_10": 1.0,
+  "Unseen_Unsharp": 1.0,
+  "Unseen_Speckle_0.05": 1.0,
+  "Unseen_MotionBlur_7": 1.0,
+  "Cmp_Gaussian_var0.01": 1.0,
+  "Cmp_Gaussian_var0.1": 0.95,
+  "Cmp_Rotation_25": 0.0,
+  "Cmp_Median_7": 1.0,
+  "PACS_PNG": 1.0,
+  "PACS_JPEG95": 1.0,
+  "Downsample_x2": 1.0
+ },
+ "per_attack_accept_tau1_isic": {
+  "Gaussian_5": 1.0,
+  "Gaussian_10": 1.0,
+  "Gaussian_20": 1.0,
+  "Gaussian_40": 0.9,
+  "SaltPepper_1%": 1.0,
+  "SaltPepper_5%": 1.0,
+  "SaltPepper_10%": 0.8,
+  "JPEG_90": 1.0,
+  "JPEG_70": 1.0,
+  "JPEG_50": 1.0,
+  "JPEG_30": 1.0,
+  "Median_3": 1.0,
+  "Median_5": 1.0,
+  "Rotation_5": 0.75,
+  "Rotation_10": 0.3,
+  "Rotation_30": 0.0,
+  "Scale_0.5": 1.0,
+  "Scale_0.75": 1.0,
+  "Crop_10%": 0.6,
+  "Crop_25%": 0.0,
+  "HistEq": 0.75,
+  "Unseen_Rotation_45": 0.0,
+  "Unseen_Gaussian_60": 0.85,
+  "Unseen_JPEG_10": 0.9,
+  "Unseen_Unsharp": 1.0,
+  "Unseen_Speckle_0.05": 0.95,
+  "Unseen_MotionBlur_7": 1.0,
+  "Cmp_Gaussian_var0.01": 1.0,
+  "Cmp_Gaussian_var0.1": 0.6,
+  "Cmp_Rotation_25": 0.0,
+  "Cmp_Median_7": 1.0,
+  "PACS_PNG": 1.0,
+  "PACS_JPEG95": 1.0,
+  "Downsample_x2": 1.0
+ },
+ "per_attack_accept_tau092_brats_handcrafted": {
+  "Gaussian_5": 1.0,
+  "Gaussian_10": 1.0,
+  "Gaussian_20": 0.85,
+  "Gaussian_40": 0.15,
+  "SaltPepper_1%": 0.65,
+  "SaltPepper_5%": 0.0,
+  "SaltPepper_10%": 0.0,
+  "JPEG_90": 1.0,
+  "JPEG_70": 1.0,
+  "JPEG_50": 1.0,
+  "JPEG_30": 1.0,
+  "Median_3": 1.0,
+  "Median_5": 1.0,
+  "Rotation_5": 0.25,
+  "Rotation_10": 0.0,
+  "Rotation_30": 0.0,
+  "Scale_0.5": 1.0,
+  "Scale_0.75": 1.0,
+  "Crop_10%": 1.0,
+  "Crop_25%": 1.0,
+  "HistEq": 0.1,
+  "Unseen_Rotation_45": 0.0,
+  "Unseen_Gaussian_60": 0.05,
+  "Unseen_JPEG_10": 1.0,
+  "Unseen_Unsharp": 1.0,
+  "Unseen_Speckle_0.05": 1.0,
+  "Unseen_MotionBlur_7": 1.0,
+  "Cmp_Gaussian_var0.01": 0.75,
+  "Cmp_Gaussian_var0.1": 0.0,
+  "Cmp_Rotation_25": 0.0,
+  "Cmp_Median_7": 1.0,
+  "PACS_PNG": 1.0,
+  "PACS_JPEG95": 1.0,
+  "Downsample_x2": 1.0
+ },
+ "cluster_bootstrap_vs_focalnet_sel": {
+  "E2_brats": {
+   "n_images": 20,
+   "n_patients": 15,
+   "mean_adv": 0.0772,
+   "ci95": [
+    0.0741,
+    0.0804
+   ]
+  },
+  "E5_nih": {
+   "n_images": 20,
+   "n_patients": 5,
+   "mean_adv": 0.0638,
+   "ci95": [
+    0.0632,
+    0.0649
+   ]
+  },
+  "E5_isic": {
+   "n_images": 20,
+   "n_patients": 20,
+   "mean_adv": 0.0706,
+   "ci95": [
+    0.0645,
+    0.077
+   ]
+  }
+ }
+}
